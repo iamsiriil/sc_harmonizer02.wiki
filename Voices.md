@@ -28,7 +28,7 @@ More permissive than previous harmonizer, allowing for tritones and sixths.
 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 12] // 0
 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]     // all else (1 - 6)
 ```
-### Voice appending order
+## Voice appending order
 
 * 4 voices (bas, ten, alt, spn)
 * 5 voices (bas, ten, alt, spn2, spn1)
